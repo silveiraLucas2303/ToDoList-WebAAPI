@@ -1,0 +1,6 @@
+16/12
+Criei o GetAll de taredfas no TarefasService
+
+Adicionei no construtor do TarefaService a função de criar o arquivo json
+
+Adicionei e testei o post com a ferrmenta httprepl 

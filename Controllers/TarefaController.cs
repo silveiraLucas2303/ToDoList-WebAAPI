@@ -9,11 +9,20 @@ public class TarefaController : ControllerBase
 {
     public TarefaController()
     {
-
     }
 
+    //Get
     [HttpGet]
     public ActionResult<List<Tarefa>> GetAll() =>
-    TarefaService.lerTarefas();
+    TarefaService.GetAll();
+
+    //Post
+    [HttpPost]
+    public IActionResult Create(Tarefa tarefa)
+    {
+        TarefaService.Add(tarefa); 
+        
+        return CreatedAtAction(nameof(GetAll), tarefa);     
+    }
 
 }
